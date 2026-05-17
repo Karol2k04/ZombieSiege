@@ -1,0 +1,28 @@
+# Unity generowane katalogi
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+# Build output
+Build/
+Builds/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.claude
+
+# Asset Store Tools
+Assets/AssetStoreTools*
+
+# Crashpad
+crash.log
+crashlytics-build.properties
